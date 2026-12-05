@@ -3,7 +3,7 @@
  "name": "MK8D into MKW Mod!",
  "author": "ad3333m",
  "category": "Mod pack",
- "version": "1.0",
+ "version": "1.1",
  "text": "!! NEEDS OVERCLOCK !! sys-clk with CPU 1785 MHz and GPU 921 MHz (handheld and docked) for Mario Kart 8 Deluxe, or the game crashes on the loading screen. Add the profile from the GitHub page (ad3333m/mk8d-into-mkw) to /config/sys-clk/config.ini. Overclocking runs the Switch hotter and drains the battery faster: your call.\n\nMario Kart 8 Deluxe 4.0.1 only. Offline only: kart physics are changed.\n\nTurns MK8D into Mario Kart World: MKW newcomers (Cow, Pianta, Cheep Cheep, Goomba, Snowman, Pokey, Peepa, Swoop, Conkdor and more) with their own icons, names, voices, kart emblems and colours; Mario and Luigi with a costume picker (Summer Mario, Summer Luigi); MKW karts, bikes, gliders, crown, font, sounds, buttons and Mario Bros. Circuit; HD models. Built from many GameBanana mods: full credits on the GitHub page.",
  "images": [
   "https://raw.githubusercontent.com/ad3333m/mk8d-into-mkw/main/screenshots/01.jpg",
@@ -17,6 +17,6 @@
  ],
  "file": "MK8D-into-MKW.zip",
  "url": "https://github.com/ad3333m/mk8d-into-mkw/releases/latest/download/MK8D-into-MKW.zip",
- "size": 422852793,
+ "size": 419626514,
  "fileText": "Needs sys-clk overclock: CPU 1785 / GPU 921. MK8D 4.0.1, offline only."
 }
