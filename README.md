@@ -47,7 +47,12 @@ Turns Mario Kart 8 Deluxe into Mario Kart World:
 
 ## Screenshots
 
-See [`screenshots/`](screenshots/).
+| | |
+|---|---|
+| ![Character select](screenshots/01.jpg) | ![Mario costume picker](screenshots/02.jpg) |
+| ![Kart select](screenshots/03.jpg) | ![Main menu](screenshots/04.jpg) |
+| ![Cups](screenshots/05.jpg) | ![More cups](screenshots/06.jpg) |
+| ![Class select](screenshots/07.jpg) | ![Loading screen](screenshots/08.jpg) |
 
 ## Credits
 
